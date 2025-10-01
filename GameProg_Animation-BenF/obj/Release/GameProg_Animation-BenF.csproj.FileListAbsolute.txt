@@ -1,0 +1,7 @@
+C:\Users\w0527459\Documents\GameProg_Animation-BenF\GameProg_Animation-BenF\bin\Release\GameProg_Animation-BenF.exe.config
+C:\Users\w0527459\Documents\GameProg_Animation-BenF\GameProg_Animation-BenF\bin\Release\GameProg_Animation-BenF.exe
+C:\Users\w0527459\Documents\GameProg_Animation-BenF\GameProg_Animation-BenF\bin\Release\GameProg_Animation-BenF.pdb
+C:\Users\w0527459\Documents\GameProg_Animation-BenF\GameProg_Animation-BenF\obj\Release\GameProg_Animation-BenF.csproj.AssemblyReference.cache
+C:\Users\w0527459\Documents\GameProg_Animation-BenF\GameProg_Animation-BenF\obj\Release\GameProg_Animation-BenF.csproj.CoreCompileInputs.cache
+C:\Users\w0527459\Documents\GameProg_Animation-BenF\GameProg_Animation-BenF\obj\Release\GameProg_Animation-BenF.exe
+C:\Users\w0527459\Documents\GameProg_Animation-BenF\GameProg_Animation-BenF\obj\Release\GameProg_Animation-BenF.pdb
